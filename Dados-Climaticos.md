@@ -14,4 +14,5 @@
 * Acessar a pasta weather-ui
 * abrir o pront de comando
 * executar o comoando: `npm install`
-* executar o comoando: `ng serve` ou `ng serve --open`
+* executar o comoando: `npm start`ou `ng serve` caso tenha o [Angular CLI](https://cli.angular.io/) instalado
+* acessar o endereço `localhost:4200`
