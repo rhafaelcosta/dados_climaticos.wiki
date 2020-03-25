@@ -20,3 +20,5 @@
 * executar o comando: `npm install`
 * executar o comando: `npm start`ou `ng serve` caso tenha o [Angular CLI](https://cli.angular.io/) instalado
 * acessar o endereço `localhost:4200`
+* Login: admin
+* Senha: admin
