@@ -1,7 +1,12 @@
 # Instruções para Deploy
 
 ### Dependências:
-* Node.js versão 10
+* [Node.js](https://nodejs.org/en/) versão 10
+* Java 1.8
+* Verificar se as dependências estão instaladas
+* abrir prompt de comando e executar o comandos abaixo:
+1. node -v
+1. java -version
 
 ### Back-end
 * Acessar a pasta weather-api
