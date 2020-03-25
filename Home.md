@@ -17,7 +17,7 @@
 * abrir o prompt de comando
 * executar o comando: `mvn package`
 * o JAR da aplicação back-end estará disponível na pasta `/target `
-* para executar o JAR => `java -jar nome_arquivo.jar`
+* para executar o JAR => `java -jar weather-api-0.0.1-SNAPSHOT.jar`
 
 ### Front-end
 * Acessar a pasta weather-ui
