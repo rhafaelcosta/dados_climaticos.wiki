@@ -1,10 +1,12 @@
 # Instruções
 
-### Dependências:
-* [Node.js](https://nodejs.org/en/) versão 10
+### Dependências do Projeto:
+* [Node.js](https://nodejs.org/en/)
+* Foi utilizado a versão 10 do Node.js, para baixar essa versão [Node.js 10](https://nodejs.org/dist/latest-v10.x/).
+* Comando para verificar se a instalação foi bem sucedida `node -v`
 * Java 1.8
 * Para verificar se as dependências estão instaladas, abra o prompt de comando e executar o comandos abaixo:
-1. `node -v`
+
 1. `java -version`
 
 ### Back-end
