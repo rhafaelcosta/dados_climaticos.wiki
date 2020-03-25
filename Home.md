@@ -14,16 +14,16 @@
 
 ### Back-end
 * Acessar a pasta weather-api
-* abrir o prompt de comando
-* executar o comando: `mvn package`
+* Abrir o prompt de comando
+* Executar o comando: `mvn package`
 * o JAR da aplicação back-end estará disponível na pasta `/target `
-* para executar o JAR => `java -jar weather-api-0.0.1-SNAPSHOT.jar`
+* Para executar o JAR => `java -jar weather-api-0.0.1-SNAPSHOT.jar`
 
 ### Front-end
 * Acessar a pasta weather-ui
-* abrir o prompt de comando
-* executar o comando: `npm install`
-* executar o comando: `npm start`ou `ng serve` caso tenha o [Angular CLI](https://cli.angular.io/) instalado
-* acessar o endereço `localhost:4200`
+* Abrir o prompt de comando
+* Executar o comando: `npm install`
+* Executar o comando: `npm start`ou `ng serve` caso tenha o [Angular CLI](https://cli.angular.io/) instalado
+* Acessar o endereço `localhost:4200`
 * Login: admin
 * Senha: admin
