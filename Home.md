@@ -1,13 +1,14 @@
 # Instruções
 
 ### Dependências do Projeto:
-* [Node.js](https://nodejs.org/en/)
-* Foi utilizado a versão 10 do Node.js, para baixar essa versão [Node.js 10](https://nodejs.org/dist/latest-v10.x/).
-* Comando para verificar se a instalação foi bem sucedida `node -v`
-* Java 1.8
-* Para verificar se as dependências estão instaladas, abra o prompt de comando e executar o comandos abaixo:
+* Node.js
+* Foi utilizado a versão 10 do Node.js, para baixar essa versão click no [link](https://nodejs.org/dist/latest-v10.x/).
+* Para verificar se a instalação foi bem sucedida, abra o prompt de comando e execute: `node -v`
 
-1. `java -version`
+* Java 
+* Foi utilizado a versão 1.8 do Java, para baixa essa versão click no [link (https://www.oracle.com/java/technologies/javase-jdk8-downloads.html)
+* Passo a Passo para [Configurar Ambiente](http://luizricardo.org/2013/11/instalando-e-configurando-o-java-development-kit-7-para-desenvolvimento/) 
+* Para verificar se o java foi configurado corretamente abra o prompt de comando e execute: `java -version`
 
 ### Back-end
 * Acessar a pasta weather-api
