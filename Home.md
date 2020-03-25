@@ -1,7 +1,5 @@
 # Instruções
 
-***
-
 ### Dependências do Projeto:
 ### **Node.js**
 * Foi utilizado a versão 10 do Node.js, para baixar essa versão click no [link](https://nodejs.org/dist/latest-v10.x/).
