@@ -1,12 +1,12 @@
 # Instruções
 
 ### Dependências do Projeto:
-* Node.js
+* **Node.js**
 * Foi utilizado a versão 10 do Node.js, para baixar essa versão click no [link](https://nodejs.org/dist/latest-v10.x/).
 * Para verificar se a instalação foi bem sucedida, abra o prompt de comando e execute: `node -v`
 
-* Java 
-* Foi utilizado a versão 1.8 do Java, para baixa essa versão click no [link (https://www.oracle.com/java/technologies/javase-jdk8-downloads.html)
+* **Java **
+* Foi utilizado a versão 1.8 do Java, para baixa essa versão click no [link] (https://www.oracle.com/java/technologies/javase-jdk8-downloads.html)
 * Passo a Passo para [Configurar Ambiente](http://luizricardo.org/2013/11/instalando-e-configurando-o-java-development-kit-7-para-desenvolvimento/) 
 * Para verificar se o java foi configurado corretamente abra o prompt de comando e execute: `java -version`
 
